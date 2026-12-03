@@ -128,17 +128,6 @@ The repository will gradually expand beyond classical ML into model evaluation, 
 - Quantization Fundamentals
 - Testing and Reproducibility
 
----
-
-## Learning Methodology
-For each algorithm or concept:
-1. Understand the underlying mathematics.
-2. Derive the important equations.
-3. Implement the algorithm where appropriate.
-4. Test it on meaningful datasets.
-5. Compare against established implementations.
-6. Investigate failure cases and limitations.
-7. Document observations and experimental results.
 
 ---
 
