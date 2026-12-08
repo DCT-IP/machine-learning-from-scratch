@@ -58,17 +58,15 @@ The focus is on mathematical intuition, manual implementation, optimization tech
 - Loss Computation
 - Weight Updates
 
----
-
-## Planned Topics
-The repository will gradually expand beyond classical ML into model evaluation, deep learning, and modern ML frameworks.
-
-### 1. Additional Classical ML
+### 7. Additional Classical ML
 - Naive Bayes
 - K-Means Clustering
 - Principal Component Analysis (PCA)
 - Random Forests
-- Gradient Boosting Fundamentals
+---
+
+## Planned Topics
+The repository will gradually expand beyond classical ML into model evaluation, deep learning, and modern ML frameworks.
 
 ### 2. Model Evaluation and Experimental Design
 - Train, Validation, and Test Splits
