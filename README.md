@@ -63,25 +63,25 @@ The focus is on mathematical intuition, manual implementation, optimization tech
 - K-Means Clustering
 - Principal Component Analysis (PCA)
 - Random Forests
----
 
-## Planned Topics
-The repository will gradually expand beyond classical ML into model evaluation, deep learning, and modern ML frameworks.
-
-### 2. Model Evaluation and Experimental Design
+### 8. Model Evaluation and Experimental Design
 - Train, Validation, and Test Splits
 - Cross-Validation
 - Data Leakage
 - Bias-Variance Trade-off
 - Regularization
 - Confusion Matrices
-- Precision, Recall, F1-Score
+- Precision, Recall, F1-Scores
 - ROC-AUC and PR-AUC
 - Probability Calibration
 - Threshold Selection
 - Feature Importance
 - Error Analysis
 - Reproducible Experiments
+---
+
+## Planned Topics
+The repository will gradually expand beyond classical ML into model evaluation, deep learning, and modern ML frameworks.
 
 ### 3. PyTorch
 - Tensors and Tensor Operations
